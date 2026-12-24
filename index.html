@@ -19,7 +19,7 @@ import {getFirestore,collection,doc,setDoc,getDoc,addDoc,updateDoc,query,orderBy
 const firebaseConfig={apiKey:'AIzaSyB2sKxl998Kl00neLk8Fm4J-yxf_eDLVrY',authDomain:'orbit-ai-76274.firebaseapp.com',databaseURL:'https://orbit-ai-76274-default-rtdb.asia-southeast1.firebasedatabase.app',projectId:'orbit-ai-76274',storageBucket:'orbit-ai-76274.firebasestorage.app',messagingSenderId:'643343234934',appId:'1:643343234934:web:b09a3d09ec82169d56ac57',measurementId:'G-6RVFH37HRX'};
 // STEP 2: इसे Firebase Hosting पर चलाएँ तो यही URL सही है। Web into App में भी Firebase Hosting URL खोलें।
 // AI API keys यहाँ कभी न डालें। Backend Firebase Cloud Function में सुरक्षित रहता है।
-const API_BASE_URL=''; // खाली = इसी Firebase Hosting domain का /api/chat
+const API_BASE_URL='https://subodh-ai-api.subodhkumarstm97.workers.dev'; // खाली = इसी Firebase Hosting domain का /api/chat
 
 const $=id=>document.getElementById(id);let app,auth,db,user=null,mode='login',conversationId=null,historyCache=[],messages=[],unsubHistory=null,unsubMessages=null,busy=false;
 function toast(s){const t=$('toast');t.textContent=s;t.style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.style.display='none',3500)}
